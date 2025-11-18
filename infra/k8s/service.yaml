@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: adoring-amit-ad6186398c-srv
+spec:
+  selector:
+    app: adoring-amit-ad6186398c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
